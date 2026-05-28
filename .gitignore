@@ -1,0 +1,5 @@
+/ket_qua_tong_hop
+.venv/
+*.log
+__pycache__/
+*.csv
