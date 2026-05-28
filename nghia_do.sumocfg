@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="nghia_do.net.xml"/>
+        <route-files value="trips_24h_random.rou.xml"/>
+        <additional-files value="edgedata.add.xml"/>
+        <!-- , calibrators.add.xml, vtypes.add.xml"/> -->
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="86400"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <collision.action value="none"/>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+        <step-log.period value="10000"/>
+        <waiting-time-memory value="1000"/>
+    </report>
+
+    <gui_only>
+        <start value="false"/>
+        <delay value="100"/>
+    </gui_only>
+
+</configuration>

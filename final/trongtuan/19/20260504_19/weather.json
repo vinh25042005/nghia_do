@@ -1,0 +1,44 @@
+{
+  "coord": {
+    "lon": 105.7941,
+    "lat": 21.0416
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 24.01,
+    "feels_like": 24.32,
+    "temp_min": 24.01,
+    "temp_max": 24.01,
+    "pressure": 1014,
+    "humidity": 71,
+    "sea_level": 1014,
+    "grnd_level": 1014
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.28,
+    "deg": 171,
+    "gust": 2.97
+  },
+  "clouds": {
+    "all": 89
+  },
+  "dt": 1777897815,
+  "sys": {
+    "country": "VN",
+    "sunrise": 1777847086,
+    "sunset": 1777893745
+  },
+  "timezone": 25200,
+  "id": 1581130,
+  "name": "Hanoi",
+  "cod": 200
+}

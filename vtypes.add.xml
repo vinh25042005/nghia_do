@@ -1,0 +1,14 @@
+<additional>
+    <vType id="motorcycle" 
+       vClass="motorcycle" 
+       width="0.80" 
+       length="2.00" 
+       minGap="0.50"
+       latAlignment="compact"
+       minGapLat="0.15" 
+       maxSpeedLat="0.5" 
+       lcSublane="0.1" 
+       lcSpeedGain="0.0" 
+       lcStrategic="2.0"
+       lcCooperative="0.5"/>
+</additional>

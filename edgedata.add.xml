@@ -1,0 +1,8 @@
+<additional>
+    <edgeData id="measure_nghia_do" 
+              file="output.xml" 
+              freq="180" 
+              excludeEmpty="true"
+              withInternal="true"
+              speedThreshold="0.2"/>
+</additional>
